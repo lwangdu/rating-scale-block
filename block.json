@@ -1,0 +1,40 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "rsb/rating-scale",
+	"version": "1.0.1",
+	"title": "Rating scale",
+	"category": "text",
+	"icon": "editor-ol",
+	"description": "A horizontal rating scale with a low label, a high label, and numbered points in between.",
+	"keywords": [ "scale", "rating", "range", "likert" ],
+	"textdomain": "rating-scale-block",
+	"attributes": {
+		"lowLabel": {
+			"type": "string",
+			"default": "No benefits"
+		},
+		"highLabel": {
+			"type": "string",
+			"default": "Substantial benefits"
+		},
+		"points": {
+			"type": "number",
+			"default": 5
+		},
+		"displayStyle": {
+			"type": "string",
+			"default": "circles"
+		},
+		"value": {
+			"type": "number",
+			"default": 0
+		}
+	},
+	"supports": {
+		"html": false,
+		"align": false
+	},
+	"editorScript": "file:./index.js",
+	"style": "file:./style.css"
+}
