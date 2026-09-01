@@ -5,6 +5,8 @@
  * Version: 1.0.1
  * Author: Lobsang Wangdu
  * Text Domain: rating-scale-block
+ *
+ * @package RatingScaleBlock
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
